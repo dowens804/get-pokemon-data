@@ -1,0 +1,2860 @@
+{
+  "lastUpdate": "2026-05-20 18:49:15.919797",
+  "cards": {
+    "A3-001": {
+      "cardId": "A3-001",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-001",
+        "illustrator": "HYOGONOSUKE",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/001",
+        "localId": "001",
+        "name": "Exeggcute",
+        "rarity": "One Diamond",
+        "set": {
+          "cardCount": {
+            "official": 155,
+            "total": 239
+          },
+          "id": "A3",
+          "logo": "https://assets.tcgdex.net/en/tcgp/A3/logo",
+          "name": "Celestial Guardians"
+        },
+        "variants": {
+          "firstEdition": false,
+          "holo": false,
+          "normal": true,
+          "reverse": false,
+          "wPromo": false
+        },
+        "variants_detailed": [
+          {
+            "type": "normal",
+            "size": "standard",
+            "variantId": "generated"
+          }
+        ],
+        "dexId": [
+          102
+        ],
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "description": "Though it may look like it's just a bunch of eggs, it's a proper Pokémon. Exeggcute communicates with others of its kind via telepathy, apparently.",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Grass",
+              "Colorless"
+            ],
+            "name": "Rolling Tackle",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "legal": {
+          "standard": false,
+          "expanded": false
+        },
+        "boosters": [
+          {
+            "id": "boo_A3-lunala",
+            "name": "Lunala"
+          }
+        ],
+        "updated": "2026-03-06T14:10:14Z",
+        "pricing": {
+          "cardmarket": null,
+          "tcgplayer": null
+        }
+      }
+    },
+    "A3-004": {
+      "cardId": "A3-004",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-004",
+        "name": "Masquerain",
+        "illustrator": "Kanako Eo",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/004",
+        "rarity": "Two Diamond",
+        "description": "It flaps its four wings to hover and fly freely in any direction�to and fro and sideways.",
+        "dexId": [
+          284
+        ],
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "Surskit",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Grass"
+            ],
+            "name": "Bug Buzz",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 0,
+        "item": []
+      }
+    },
+    "A3-005": {
+      "cardId": "A3-005",
+      "cardCount": 5,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-005",
+        "name": "Maractus",
+        "illustrator": "Kagemaru Himeno",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/005",
+        "rarity": "One Diamond",
+        "description": "With noises that could be mistaken for the rattles of maracas, it creates an upbeat rhythm, startling bird Pok�mon and making them fly off in a hurry.",
+        "dexId": [
+          556
+        ],
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Grass",
+              "Colorless"
+            ],
+            "name": "Sting",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-006": {
+      "cardId": "A3-006",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-006",
+        "name": "Karrablast",
+        "illustrator": "OOYAMA",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/006",
+        "rarity": "One Diamond",
+        "description": "Its strange physiology reacts to electrical energy in interesting ways. The presence of a Shelmet will cause this Pok�mon to evolve.",
+        "dexId": [
+          588
+        ],
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Headbutt",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-010": {
+      "cardId": "A3-010",
+      "cardCount": 4,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-010",
+        "name": "Rowlet",
+        "illustrator": "Saya Tsuruta",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/010",
+        "rarity": "One Diamond",
+        "description": "It sends its feathers, which are as sharp as blades, flying in attack. Its legs are strong, so its kicks are also formidable.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-011": {
+      "cardId": "A3-011",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-011",
+        "name": "Dartrix",
+        "illustrator": "Mizue",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/011",
+        "rarity": "Two Diamond",
+        "description": "This narcissistic Pok�mon is a clean freak. If you don't groom it diligently, it may stop listening to you.",
+        "dexId": [
+          723
+        ],
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "Rowlet",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Grass"
+            ],
+            "name": "Razor Wing",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-013": {
+      "cardId": "A3-013",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-013",
+        "name": "Grubbin",
+        "illustrator": "Yuka Morii",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/013",
+        "rarity": "One Diamond",
+        "description": "Its natural enemies, like Rookidee, may flee rather than risk getting caught in its large mandibles that can snap thick tree branches.",
+        "dexId": [
+          736
+        ],
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Gnaw",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-014": {
+      "cardId": "A3-014",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-014",
+        "name": "Fomantis",
+        "illustrator": "Kagemaru Himeno",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/014",
+        "rarity": "One Diamond",
+        "description": "Fomantis hates having its naps interrupted. It fires off beams using energy it gathers by bathing in the sun.",
+        "dexId": [
+          753
+        ],
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Grass"
+            ],
+            "name": "Leafage",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-015": {
+      "cardId": "A3-015",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-015",
+        "name": "Lurantis",
+        "illustrator": "AKIRA EGAWA",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/015",
+        "rarity": "Two Diamond",
+        "description": "By masquerading as a bug Pok�mon, it lowers the guard of actual bug Pok�mon lured in by a scent of sweet flowers. Its sickles bring them down.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-016": {
+      "cardId": "A3-016",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-016",
+        "name": "Morelull",
+        "illustrator": "You Iribi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/016",
+        "rarity": "One Diamond",
+        "description": "Pok�mon living in the forest eat the delicious caps on Morelull's head. The caps regrow overnight.",
+        "dexId": [
+          755
+        ],
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Stampede",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-017": {
+      "cardId": "A3-017",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-017",
+        "name": "Shiinotic",
+        "illustrator": "Suwama Chiaki",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/017",
+        "rarity": "Two Diamond",
+        "description": "Its flickering spores lure in prey and put them to sleep. Once this Pok�mon has its prey snoozing, it drains their vitality with its fingertips.",
+        "dexId": [
+          756
+        ],
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "evolveFrom": "Morelull",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Grass",
+              "Colorless"
+            ],
+            "name": "Flickering Light",
+            "damage": 50
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-025": {
+      "cardId": "A3-025",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-025",
+        "name": "Growlithe",
+        "illustrator": "Naoyo Kimura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/025",
+        "rarity": "One Diamond",
+        "description": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+        "dexId": [
+          58
+        ],
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Fire",
+              "Colorless"
+            ],
+            "name": "Combustion",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Water",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-028": {
+      "cardId": "A3-028",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-028",
+        "name": "Fletchinder",
+        "illustrator": "Mina Nakai",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/028",
+        "rarity": "One Diamond",
+        "description": "Fletchinder scatters embers in tall grass where bug Pok�mon might be hiding and then catches them as they come leaping out.",
+        "dexId": [
+          662
+        ],
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "evolveFrom": "Fletchling",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Fire"
+            ],
+            "name": "Steady Firebreathing",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-030": {
+      "cardId": "A3-030",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-030",
+        "name": "Litten",
+        "illustrator": "Akira Komayama",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/030",
+        "rarity": "One Diamond",
+        "description": "If you try too hard to get close to it, it won't open up to you. Even if you do grow close, giving it too much affection is still a no-no.",
+        "dexId": [
+          725
+        ],
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Fire"
+            ],
+            "name": "Heat Tackle",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Water",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-032": {
+      "cardId": "A3-032",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-032",
+        "name": "Torracat",
+        "illustrator": "tetsuya koizumi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/032",
+        "rarity": "Two Diamond",
+        "description": "Torracat will let its Trainer coddle it once they've grown close, but it's a powerful, sharp-clawed Pok�mon, so its Trainer gets covered in scratches.",
+        "dexId": [
+          726
+        ],
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "evolveFrom": "Litten",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Fire"
+            ],
+            "name": "Heat Tackle",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Water",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-038": {
+      "cardId": "A3-038",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-038",
+        "name": "Alolan Sandshrew",
+        "illustrator": "ryoma uratsuka",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/038",
+        "rarity": "One Diamond",
+        "description": "Life on mountains covered with deep snow has granted this Pok�mon a body of ice that's as hard as steel.",
+        "dexId": [
+          27
+        ],
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Water"
+            ],
+            "name": "Scratch",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Metal",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-039": {
+      "cardId": "A3-039",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-039",
+        "name": "Alolan Sandslash",
+        "illustrator": "Hasuno",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/039",
+        "rarity": "Two Diamond",
+        "description": "It uses large, hooked claws to cut a path through deep snow as it runs. On snowy mountains, this Sandslash is faster than any other Pok�mon.",
+        "dexId": [
+          28
+        ],
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "Alolan Sandshrew",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Water"
+            ],
+            "name": "Spike Armor",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Metal",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-040": {
+      "cardId": "A3-040",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-040",
+        "name": "Alolan Vulpix",
+        "illustrator": "You Iribi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/040",
+        "rarity": "One Diamond",
+        "description": "After long years in the ever-snowcapped mountains of Alola, this Vulpix has gained power over ice.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-044": {
+      "cardId": "A3-044",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-044",
+        "name": "Lapras",
+        "illustrator": "Hitoshi Ariga",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/044",
+        "rarity": "Two Diamond",
+        "description": "A smart and kindhearted Pok�mon, it glides across the surface of the sea while its beautiful song echoes around it.",
+        "dexId": [
+          131
+        ],
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Water",
+              "Water",
+              "Colorless"
+            ],
+            "name": "Surf",
+            "damage": 70
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-045": {
+      "cardId": "A3-045",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-045",
+        "name": "Popplio",
+        "illustrator": "Kanami Ogata",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/045",
+        "rarity": "One Diamond",
+        "description": "The balloons it inflates with its nose grow larger and larger as it practices day by day.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-047": {
+      "cardId": "A3-047",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-047",
+        "name": "Brionne",
+        "illustrator": "Saya Tsuruta",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/047",
+        "rarity": "Two Diamond",
+        "description": "It gets excited when it sees a dance it doesn't know. This hard worker practices diligently until it can learn that dance.",
+        "dexId": [
+          729
+        ],
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "Popplio",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Water"
+            ],
+            "name": "Wave Splash",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-052": {
+      "cardId": "A3-052",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-052",
+        "name": "Dewpider",
+        "illustrator": "Atsuko Nishida",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/052",
+        "rarity": "One Diamond",
+        "description": "It forms a water bubble at the rear of its body and then covers its head with it. Meeting another Dewpider means comparing water-bubble sizes.",
+        "dexId": [
+          751
+        ],
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Water",
+              "Colorless"
+            ],
+            "name": "Hook",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-053": {
+      "cardId": "A3-053",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-053",
+        "name": "Araquanid",
+        "illustrator": "kodama",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/053",
+        "rarity": "Two Diamond",
+        "description": "It launches water bubbles with its legs, drowning prey within the bubbles. This Pok�mon can then take its time to savor its meal.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-054": {
+      "cardId": "A3-054",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-054",
+        "name": "Pyukumuku",
+        "illustrator": "You Iribi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/054",
+        "rarity": "One Diamond",
+        "description": "It lives in warm, shallow waters. If it encounters a foe, it will spit out its internal organs as a means to punch them.",
+        "dexId": [
+          771
+        ],
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Water"
+            ],
+            "name": "Sprinkle Water",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-055": {
+      "cardId": "A3-055",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-055",
+        "name": "Bruxish",
+        "illustrator": "Masakazu Fukuda",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/055",
+        "rarity": "One Diamond",
+        "description": "It grinds its teeth with great force to stimulate its brain. It fires the psychic energy created by this process from the protuberance on its head.",
+        "dexId": [
+          779
+        ],
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Water",
+              "Colorless"
+            ],
+            "name": "Wave Splash",
+            "damage": 50
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-057": {
+      "cardId": "A3-057",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-057",
+        "name": "Pikachu",
+        "illustrator": "Naoyo Kimura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/057",
+        "rarity": "One Diamond",
+        "description": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+        "dexId": [
+          25
+        ],
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Tail Smack",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-061": {
+      "cardId": "A3-061",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-061",
+        "name": "Alolan Golem",
+        "illustrator": "kawayoo",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/061",
+        "rarity": "Three Diamond",
+        "description": "It's grumpy and stubborn. If you upset it, it discharges electricity from the surface of its body and growls with a voice like thunder.",
+        "dexId": [
+          76
+        ],
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ],
+        "evolveFrom": "Alolan Graveler",
+        "stage": "Stage2",
+        "attacks": [
+          {
+            "cost": [
+              "Lightning",
+              "Lightning",
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Super Zap Cannon",
+            "damage": 150
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 4,
+        "item": []
+      }
+    },
+    "A3-062": {
+      "cardId": "A3-062",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-062",
+        "name": "Helioptile",
+        "illustrator": "0313",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/062",
+        "rarity": "One Diamond",
+        "description": "When spread, the frills on its head act like solar panels, generating the power behind this Pok�mon's electric moves.",
+        "dexId": [
+          694
+        ],
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Smash Kick",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-064": {
+      "cardId": "A3-064",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-064",
+        "name": "Charjabug",
+        "illustrator": "Naoki Saito",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/064",
+        "rarity": "Two Diamond",
+        "description": "While its durable shell protects it from attacks, Charjabug strikes at enemies with jolts of electricity discharged from the tips of its jaws.",
+        "dexId": [
+          737
+        ],
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "evolveFrom": "Grubbin",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Lightning"
+            ],
+            "name": "Vise Grip",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-070": {
+      "cardId": "A3-070",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-070",
+        "name": "Sableye",
+        "illustrator": "Aya Kusube",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/070",
+        "rarity": "Two Diamond",
+        "description": "It dwells in the darkness of caves. It uses its sharp claws to dig up gems to nourish itself.",
+        "dexId": [
+          302
+        ],
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Colorless"
+            ],
+            "name": "Corner",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-071": {
+      "cardId": "A3-071",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-071",
+        "name": "Spoink",
+        "illustrator": "Sekio",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/071",
+        "rarity": "One Diamond",
+        "description": "Spoink will die if it stops bouncing. The pearl on its head amplifies its psychic powers.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-072": {
+      "cardId": "A3-072",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-072",
+        "name": "Grumpig",
+        "illustrator": "Yukiko Baba",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/072",
+        "rarity": "Two Diamond",
+        "description": "It can perform odd dance steps to influence foes. Its style of dancing became hugely popular overseas.",
+        "dexId": [
+          326
+        ],
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "Spoink",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Zen Headbutt",
+            "damage": 70
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-073": {
+      "cardId": "A3-073",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-073",
+        "name": "Lunatone",
+        "illustrator": "Hisao Nakamura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/073",
+        "rarity": "One Diamond",
+        "description": "The phase of the moon apparently has some effect on its power. It's active on the night of a full moon.",
+        "dexId": [
+          337
+        ],
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Colorless"
+            ],
+            "name": "Moon Press",
+            "damage": 50
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-074": {
+      "cardId": "A3-074",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-074",
+        "name": "Shuppet",
+        "illustrator": "Kyoko Umemoto",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/074",
+        "rarity": "One Diamond",
+        "description": "It loves to feed on feelings like envy and malice. Its upright horn catches the emotions of people.",
+        "dexId": [
+          353
+        ],
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic"
+            ],
+            "name": "Will-O-Wisp",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-075": {
+      "cardId": "A3-075",
+      "cardCount": 4,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-075",
+        "name": "Banette",
+        "illustrator": "Aya Kusube",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/075",
+        "rarity": "One Diamond",
+        "description": "This Pok�mon developed from an abandoned doll that amassed a grudge. It is seen in dark alleys.",
+        "dexId": [
+          354
+        ],
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "Shuppet",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic"
+            ],
+            "name": "Night Bind",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-076": {
+      "cardId": "A3-076",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-076",
+        "name": "Oricorio",
+        "illustrator": "Jerky",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/076",
+        "rarity": "Two Diamond",
+        "description": "This form of Oricorio has sipped pink nectar. It elevates its mind with the gentle steps of its dance, then unleashes its psychic energy.",
+        "dexId": [
+          741
+        ],
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Psychic"
+            ],
+            "name": "Dazzle Dance",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-077": {
+      "cardId": "A3-077",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-077",
+        "name": "Oricorio",
+        "illustrator": "Jerky",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/077",
+        "rarity": "Two Diamond",
+        "description": "This form of Oricorio has sipped purple nectar. It uses ethereal dance steps to call forth the spirits of the dead.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-079": {
+      "cardId": "A3-079",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-079",
+        "name": "Ribombee",
+        "illustrator": "Megumi Mizutani",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/079",
+        "rarity": "One Diamond",
+        "description": "It makes pollen puffs from pollen and nectar. The puffs' effects depend on the type of ingredients and how much of each one is used.",
+        "dexId": [
+          743
+        ],
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "Cutiefly",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Fairy Wind",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Metal",
+            "value": "+20"
+          }
+        ],
+        "retreat": 0,
+        "item": []
+      }
+    },
+    "A3-081": {
+      "cardId": "A3-081",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-081",
+        "name": "Sandygast",
+        "illustrator": "Akira Komayama",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/081",
+        "rarity": "One Diamond",
+        "description": "If it loses its shovel, it will stick something else�like a branch�in its head to make do until it finds another shovel.",
+        "dexId": [
+          769
+        ],
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Colorless"
+            ],
+            "name": "Vibration",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-085": {
+      "cardId": "A3-085",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-085",
+        "name": "Cosmog",
+        "illustrator": "sui",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/085",
+        "rarity": "One Diamond",
+        "description": "Even though its helpless, gaseous body can be blown away by the slightest breeze, it doesn't seem to care.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-086": {
+      "cardId": "A3-086",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-086",
+        "name": "Cosmoem",
+        "illustrator": "Aya Kusube",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/086",
+        "rarity": "Two Diamond",
+        "description": "The king who ruled Alola in times of antiquity called it\nthe “cocoon of the stars” and built an altar to worship it.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-088": {
+      "cardId": "A3-088",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-088",
+        "name": "Necrozma",
+        "illustrator": "Masakazu Fukuda",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/088",
+        "rarity": "Three Diamond",
+        "description": "It looks somehow pained as it rages around in search of light, which serves as its energy. It's apparently from another world.",
+        "dexId": [
+          800
+        ],
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Psychic",
+              "Psychic",
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Prismatic Laser",
+            "damage": 120
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Darkness",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-089": {
+      "cardId": "A3-089",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-089",
+        "name": "Cubone",
+        "illustrator": "kawayoo",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/089",
+        "rarity": "One Diamond",
+        "description": "When the memory of its departed mother brings it to tears, its cries echo mournfully within the skull it wears on its head.",
+        "dexId": [
+          104
+        ],
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Beat",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Grass",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-091": {
+      "cardId": "A3-091",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-091",
+        "name": "Hariyama",
+        "illustrator": "Miki Tanaka",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/091",
+        "rarity": "Two Diamond",
+        "description": "It loves challenging others to tests of strength. It has the power to stop a train with a slap.",
+        "dexId": [
+          297
+        ],
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "Makuhita",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting",
+              "Colorless"
+            ],
+            "name": "Push Out",
+            "damage": 50
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 3,
+        "item": []
+      }
+    },
+    "A3-093": {
+      "cardId": "A3-093",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-093",
+        "name": "Drilbur",
+        "illustrator": "Tomokazu Komiya",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/093",
+        "rarity": "One Diamond",
+        "description": "It brings its claws together and whirls around at high speed before rushing toward its prey.",
+        "dexId": [
+          529
+        ],
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Scratch",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Grass",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-094": {
+      "cardId": "A3-094",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-094",
+        "name": "Timburr",
+        "illustrator": "Mizue",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/094",
+        "rarity": "One Diamond",
+        "description": "It loves helping out with construction projects. It loves it so much that if rain causes work to halt, it swings its log around and throws a tantrum.",
+        "dexId": [
+          532
+        ],
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting"
+            ],
+            "name": "Corkscrew Punch",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-095": {
+      "cardId": "A3-095",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-095",
+        "name": "Gurdurr",
+        "illustrator": "Naoki Saito",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/095",
+        "rarity": "Two Diamond",
+        "description": "It shows off its muscles to Machoke and other Gurdurr. If it fails to measure up to the other Pokémon, it lies low for a little while.",
+        "dexId": [
+          533
+        ],
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "Timburr",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting",
+              "Colorless"
+            ],
+            "name": "Strength",
+            "damage": 40
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-096": {
+      "cardId": "A3-096",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-096",
+        "name": "Conkeldurr",
+        "illustrator": "kawayoo",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/096",
+        "rarity": "Three Diamond",
+        "description": "Concrete mixed by Conkeldurr is much more durable than normal concrete, even when the compositions of the two materials are the same.",
+        "dexId": [
+          534
+        ],
+        "hp": 150,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "Gurdurr",
+        "stage": "Stage2",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting",
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Mega Punch",
+            "damage": 80
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 3,
+        "item": []
+      }
+    },
+    "A3-097": {
+      "cardId": "A3-097",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-097",
+        "name": "Crabrawler",
+        "illustrator": "kirisAki",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/097",
+        "rarity": "One Diamond",
+        "description": "This Pokémon punches trees and eats the berries that drop down, training itself and getting food at the same time.",
+        "dexId": [
+          739
+        ],
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Punch",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-098": {
+      "cardId": "A3-098",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-098",
+        "name": "Rockruff",
+        "illustrator": "Oswaldo KATO",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/098",
+        "rarity": "One Diamond",
+        "description": "This Pokémon is very friendly when it's young. Its disposition becomes vicious once it matures, but it never forgets the kindness of its master.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-101": {
+      "cardId": "A3-101",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-101",
+        "name": "Lycanroc",
+        "illustrator": "5ban Graphics",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/101",
+        "rarity": "Three Diamond",
+        "description": "This Pokémon uses its rocky mane to slash any who approach. It will even disobey its Trainer if it dislikes the orders it was given.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-103": {
+      "cardId": "A3-103",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-103",
+        "name": "Mudsdale",
+        "illustrator": "Takeshi Nakamura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/103",
+        "rarity": "Two Diamond",
+        "description": "This Pokémon has been treasured not just for its physical labor but also because it produces high-quality mud used for making pottery.",
+        "dexId": [
+          750
+        ],
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "Mudbray",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting",
+              "Fighting",
+              "Fighting",
+              "Colorless"
+            ],
+            "name": "High Horsepower",
+            "damage": 140
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Grass",
+            "value": "+20"
+          }
+        ],
+        "retreat": 4,
+        "item": []
+      }
+    },
+    "A3-104": {
+      "cardId": "A3-104",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-104",
+        "name": "Passimian ex",
+        "illustrator": "PLANETA Tsuji",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/104",
+        "rarity": "Four Diamond",
+        "description": "",
+        "dexId": [
+          766
+        ],
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Fighting",
+              "Colorless"
+            ],
+            "name": "Seismic Toss",
+            "damage": 60
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Psychic",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-105": {
+      "cardId": "A3-105",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-105",
+        "name": "Minior",
+        "illustrator": "Amelicart",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/105",
+        "rarity": "Two Diamond",
+        "description": "Places where Minior fall from the night sky are few and far between, with Alola being one of the precious few.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-106": {
+      "cardId": "A3-106",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-106",
+        "name": "Alolan Rattata",
+        "illustrator": "nagimiso",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/106",
+        "rarity": "One Diamond",
+        "description": "It shows no interest in anything that isn't fresh. If you take it shopping with you, it will help you pick out ingredients.",
+        "dexId": [
+          19
+        ],
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness"
+            ],
+            "name": "Bite",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Grass",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-108": {
+      "cardId": "A3-108",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-108",
+        "name": "Alolan Meowth",
+        "illustrator": "sui",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/108",
+        "rarity": "One Diamond",
+        "description": "It's accustomed to luxury because it used to live with Alolan royalty. As a result, it's very picky about food.",
+        "dexId": [
+          52
+        ],
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness"
+            ],
+            "name": "Scratch",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Grass",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-110": {
+      "cardId": "A3-110",
+      "cardCount": 4,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-110",
+        "name": "Alolan Grimer",
+        "illustrator": "Akira Komayama",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/110",
+        "rarity": "One Diamond",
+        "description": "There are a hundred or so of them living in Alola's waste-disposal site. They're all hard workers who eat a lot of trash.",
+        "dexId": [
+          88
+        ],
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness",
+              "Colorless"
+            ],
+            "name": "Sludge Toss",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-112": {
+      "cardId": "A3-112",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-112",
+        "name": "Absol",
+        "illustrator": "Anesaki Dynamic",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/112",
+        "rarity": "Three Diamond",
+        "description": "Swift as the wind, Absol races through fields and mountains. Its curved, bow-like horn is acutely sensitive to the warning signs of natural disasters.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-113": {
+      "cardId": "A3-113",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-113",
+        "name": "Trubbish",
+        "illustrator": "Tomokazu Komiya",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/113",
+        "rarity": "One Diamond",
+        "description": "Its favorite places are unsanitary ones. If you leave trash lying around, you could even find one of these Pokémon living in your room.",
+        "dexId": [
+          568
+        ],
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness"
+            ],
+            "name": "Pound",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-114": {
+      "cardId": "A3-114",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-114",
+        "name": "Garbodor",
+        "illustrator": "match",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/114",
+        "rarity": "Two Diamond",
+        "description": "This Pokémon eats trash, which turns into poison inside its body. The main component of the poison depends on what sort of trash was eaten.",
+        "dexId": [
+          569
+        ],
+        "hp": 120,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "Trubbish",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness",
+              "Darkness",
+              "Colorless"
+            ],
+            "name": "Super Poison Breath",
+            "damage": 70
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 3,
+        "item": []
+      }
+    },
+    "A3-115": {
+      "cardId": "A3-115",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-115",
+        "name": "Mareanie",
+        "illustrator": "Saya Tsuruta",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/115",
+        "rarity": "One Diamond",
+        "description": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+        "dexId": [
+          747
+        ],
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Darkness"
+            ],
+            "name": "Pierce",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-116": {
+      "cardId": "A3-116",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-116",
+        "name": "Toxapex",
+        "illustrator": "chibi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/116",
+        "rarity": "One Diamond",
+        "description": "This Pokémon lives within a dome made by its own legs. Toxapex monitors its surroundings by sensing the flow of the tide through its spikes.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-117": {
+      "cardId": "A3-117",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-117",
+        "name": "Alolan Diglett",
+        "illustrator": "Naoyo Kimura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/117",
+        "rarity": "One Diamond",
+        "description": "The metal-rich geology of this Pokémon's habitat caused it to develop steel whiskers on its head.",
+        "dexId": [
+          50
+        ],
+        "hp": 50,
+        "types": [
+          "Metal"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Metal"
+            ],
+            "name": "Headbutt",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-118": {
+      "cardId": "A3-118",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-118",
+        "name": "Alolan Dugtrio",
+        "illustrator": "Yuka Morii",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/118",
+        "rarity": "One Diamond",
+        "description": "Their beautiful, metallic whiskers create a sort of protective helmet on their heads, and they also function as highly precise sensors.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-120": {
+      "cardId": "A3-120",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-120",
+        "name": "Escavalier",
+        "illustrator": "Satoshi Shirai",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/120",
+        "rarity": "Two Diamond",
+        "description": "Wearing the shell covering they stole from Shelmet, they defend themselves and attack with two lances.",
+        "dexId": [
+          589
+        ],
+        "hp": 110,
+        "types": [
+          "Metal"
+        ],
+        "evolveFrom": "Karrablast",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Metal"
+            ],
+            "name": "Pike",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 3,
+        "item": []
+      }
+    },
+    "A3-121": {
+      "cardId": "A3-121",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-121",
+        "name": "Klefki",
+        "illustrator": "Shin Nagasawa",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/121",
+        "rarity": "Three Diamond",
+        "description": "Once it absorbs a key's metal ions, it discards the key without a second thought. However, it will hang on to keys it favors for decades.",
+        "dexId": [
+          707
+        ],
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Metal"
+            ],
+            "name": "Unlock",
+            "damage": 10
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-122": {
+      "cardId": "A3-122",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-122",
+        "name": "Solgaleo ex",
+        "illustrator": "PLANETA CG Works",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/122",
+        "rarity": "Four Diamond",
+        "description": "",
+        "dexId": [
+          791
+        ],
+        "hp": 180,
+        "types": [
+          "Metal"
+        ],
+        "evolveFrom": "Cosmoem",
+        "stage": "Stage2",
+        "attacks": [
+          {
+            "cost": [
+              "Metal",
+              "Metal"
+            ],
+            "name": "Sol Breaker",
+            "damage": 120
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fire",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-124": {
+      "cardId": "A3-124",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-124",
+        "name": "Drampa",
+        "illustrator": "Anesaki Dynamic",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/124",
+        "rarity": "Three Diamond",
+        "description": "The mountains it calls home are nearly two miles in height. On rare occasions, it descends to play with the children living in the towns below.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-126": {
+      "cardId": "A3-126",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-126",
+        "name": "Hakamo-o",
+        "illustrator": "Ryuta Fuse",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/126",
+        "rarity": "Two Diamond",
+        "description": "The scaleless, scarred parts of its body are signs of its strength. It shows them off to defeated opponents.",
+        "dexId": [
+          783
+        ],
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "evolveFrom": "Jangmo-o",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Lightning",
+              "Fighting"
+            ],
+            "name": "Dragon Claw",
+            "damage": 60
+          }
+        ],
+        "weaknesses": [],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-128": {
+      "cardId": "A3-128",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-128",
+        "name": "Tauros",
+        "illustrator": "Kazumasa Yasukuni",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/128",
+        "rarity": "Two Diamond",
+        "description": "When Tauros begins whipping itself with its tails, it's a warning that the Pokémon is about to charge with astounding speed.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-129": {
+      "cardId": "A3-129",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-129",
+        "name": "Skitty",
+        "illustrator": "Sumiyoshi Kizuki",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/129",
+        "rarity": "One Diamond",
+        "description": "It can't stop itself from chasing moving things, and it runs in a circle, chasing its own tail.",
+        "dexId": [
+          300
+        ],
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Tackle",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-130": {
+      "cardId": "A3-130",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-130",
+        "name": "Delcatty",
+        "illustrator": "0313",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/130",
+        "rarity": "Two Diamond",
+        "description": "It dislikes dirty places. It often searches for a comfortable place in which to groom itself.",
+        "dexId": [
+          301
+        ],
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "Skitty",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Energy Assist",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-133": {
+      "cardId": "A3-133",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-133",
+        "name": "Pikipek",
+        "illustrator": "Shin Nagasawa",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/133",
+        "rarity": "One Diamond",
+        "description": "It pecks at trees with its hard beak. You can get some idea of its mood or condition from the rhythm of its pecking.",
+        "dexId": [
+          731
+        ],
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Peck",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-134": {
+      "cardId": "A3-134",
+      "cardCount": 3,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-134",
+        "name": "Trumbeak",
+        "illustrator": "Kouki Saitou",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/134",
+        "rarity": "One Diamond",
+        "description": "It can bend the tip of its beak to produce over a hundred different cries at will.",
+        "dexId": [
+          732
+        ],
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "Pikipek",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Glide",
+            "damage": 30
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Lightning",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-136": {
+      "cardId": "A3-136",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-136",
+        "name": "Yungoos",
+        "illustrator": "Shigenori Negishi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/136",
+        "rarity": "One Diamond",
+        "description": "Its stomach fills most of its torso. It wanders the same path every day, searching for fresh food.",
+        "dexId": [
+          734
+        ],
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless"
+            ],
+            "name": "Tackle",
+            "damage": 20
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-137": {
+      "cardId": "A3-137",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-137",
+        "name": "Gumshoos",
+        "illustrator": "Shigenori Negishi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/137",
+        "rarity": "One Diamond",
+        "description": "Once it finds signs of prey, it will patiently stake out the location, waiting until the sun goes down.",
+        "dexId": [
+          735
+        ],
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "Yungoos",
+        "stage": "Stage1",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Headbang",
+            "damage": 50
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 1,
+        "item": []
+      }
+    },
+    "A3-138": {
+      "cardId": "A3-138",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-138",
+        "name": "Stufful",
+        "illustrator": "Sanosuke Sakuma",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/138",
+        "rarity": "One Diamond",
+        "description": "Its fluffy fur is a delight to pet, but carelessly reaching out to touch this Pokémon could result in painful retaliation.",
+        "dexId": [
+          759
+        ],
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless",
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Hammer In",
+            "damage": 60
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-141": {
+      "cardId": "A3-141",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-141",
+        "name": "Komala",
+        "illustrator": "Kouki Saitou",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/141",
+        "rarity": "Two Diamond",
+        "description": "Komala spends its entire life sleeping. It feeds on leaves that contain a potent poison only Komala can break down.",
+        "dexId": [
+          775
+        ],
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "evolveFrom": "",
+        "stage": "Basic",
+        "attacks": [
+          {
+            "cost": [
+              "Colorless",
+              "Colorless"
+            ],
+            "name": "Rolling Tackle",
+            "damage": 70
+          }
+        ],
+        "weaknesses": [
+          {
+            "type": "Fighting",
+            "value": "+20"
+          }
+        ],
+        "retreat": 2,
+        "item": []
+      }
+    },
+    "A3-142": {
+      "cardId": "A3-142",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-142",
+        "name": "Big Malasada",
+        "illustrator": "5ban Graphics",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/142",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Heal 10 damage and remove a random Special Condition from your Active Pokémon.",
+        "trainerType": "Item"
+      }
+    },
+    "A3-144": {
+      "cardId": "A3-144",
+      "cardCount": 5,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-144",
+        "name": "Rare Candy",
+        "illustrator": "Toyste Beach",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/144",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Choose 1 of your Basic Pokémon in play. If you have a Stage 2 card in your hand that evolves from that Pokémon, put that card onto the Basic Pokémon to evolve it, skipping the Stage 1. You can't use this card during your first turn or on a Basic Pokémon that was put into play this turn.",
+        "trainerType": "Item"
+      }
+    },
+    "A3-147": {
+      "cardId": "A3-147",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-147",
+        "name": "Leaf Cape",
+        "illustrator": "Toyste Beach",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/147",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "The {G} Pokémon this card is attached to gets +30 HP.",
+        "trainerType": "Tool"
+      }
+    },
+    "A3-148": {
+      "cardId": "A3-148",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-148",
+        "name": "Acerola",
+        "illustrator": "Susumu Maeya",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/148",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Choose 1 of your Palossand or Mimikyu that has damage on it, and move 40 of its damage to your opponent's Active Pokémon.",
+        "trainerType": "Supporter"
+      }
+    },
+    "A3-150": {
+      "cardId": "A3-150",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-150",
+        "name": "Kiawe",
+        "illustrator": "Hideki Ishikawa",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/150",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Choose 1 of your Alolan Marowak or Turtonator. Take 2 {R} Energy from your Energy Zone and attach it to that Pokémon. Your turn ends.",
+        "trainerType": "Supporter"
+      }
+    },
+    "A3-151": {
+      "cardId": "A3-151",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-151",
+        "name": "Guzma",
+        "illustrator": "GOSSAN",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/151",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Discard all Pokémon Tool cards attached to each of your opponent's Pokémon.",
+        "trainerType": "Supporter"
+      }
+    },
+    "A3-154": {
+      "cardId": "A3-154",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-154",
+        "name": "Mallow",
+        "illustrator": "En Morikura",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/154",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Heal all damage from 1 of your Shiinotic or Tsareena. If you do, discard all Energy from that Pokémon.",
+        "trainerType": "Supporter"
+      }
+    },
+    "A3-155": {
+      "cardId": "A3-155",
+      "cardCount": 2,
+      "fullCardInfo": {
+        "category": "Trainer",
+        "id": "A3-155",
+        "name": "Lillie",
+        "illustrator": "hechima",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/155",
+        "rarity": "Two Diamond",
+        "description": "",
+        "effect": "Heal 60 damage from 1 of your Stage 2 Pokémon.",
+        "trainerType": "Supporter"
+      }
+    },
+    "A3-160": {
+      "cardId": "A3-160",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-160",
+        "name": "Alolan Marowak",
+        "illustrator": "Gemi",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/160",
+        "rarity": "One Star",
+        "description": "This Pokémon sets the bone it holds on fire and dances through the night as a way to mourn its fallen allies.",
+        "effect": "",
+        "trainerType": ""
+      }
+    },
+    "A3-236": {
+      "cardId": "A3-236",
+      "cardCount": 1,
+      "fullCardInfo": {
+        "category": "Pokemon",
+        "id": "A3-236",
+        "name": "Marowak ex",
+        "illustrator": "PLANETA Mochizuki",
+        "image": "https://assets.tcgdex.net/en/tcgp/A3/236",
+        "rarity": "Two Shiny",
+        "description": "",
+        "effect": "",
+        "trainerType": ""
+      }
+    }
+  }
+}

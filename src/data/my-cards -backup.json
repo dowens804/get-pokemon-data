@@ -1,0 +1,445 @@
+{
+  "lastUpdate": "2026-05-10 12:39:36.562009",
+  "cards": {
+    "A3-001": {
+      "cardId": "A3-001",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-004": {
+      "cardId": "A3-004",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-005": {
+      "cardId": "A3-005",
+      "cardCount": 5,
+      "fullCardInfo": null
+    },
+    "A3-006": {
+      "cardId": "A3-006",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-010": {
+      "cardId": "A3-010",
+      "cardCount": 4,
+      "fullCardInfo": null
+    },
+    "A3-011": {
+      "cardId": "A3-011",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-013": {
+      "cardId": "A3-013",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-014": {
+      "cardId": "A3-014",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-015": {
+      "cardId": "A3-015",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-016": {
+      "cardId": "A3-016",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-017": {
+      "cardId": "A3-017",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-025": {
+      "cardId": "A3-025",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-028": {
+      "cardId": "A3-028",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-030": {
+      "cardId": "A3-030",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-032": {
+      "cardId": "A3-032",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-038": {
+      "cardId": "A3-038",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-039": {
+      "cardId": "A3-039",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-040": {
+      "cardId": "A3-040",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-044": {
+      "cardId": "A3-044",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-045": {
+      "cardId": "A3-045",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-047": {
+      "cardId": "A3-047",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-052": {
+      "cardId": "A3-052",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-053": {
+      "cardId": "A3-053",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-054": {
+      "cardId": "A3-054",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-055": {
+      "cardId": "A3-055",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-057": {
+      "cardId": "A3-057",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-061": {
+      "cardId": "A3-061",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-062": {
+      "cardId": "A3-062",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-064": {
+      "cardId": "A3-064",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-070": {
+      "cardId": "A3-070",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-071": {
+      "cardId": "A3-071",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-072": {
+      "cardId": "A3-072",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-073": {
+      "cardId": "A3-073",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-074": {
+      "cardId": "A3-074",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-075": {
+      "cardId": "A3-075",
+      "cardCount": 4,
+      "fullCardInfo": null
+    },
+    "A3-076": {
+      "cardId": "A3-076",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-077": {
+      "cardId": "A3-077",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-079": {
+      "cardId": "A3-079",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-081": {
+      "cardId": "A3-081",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-085": {
+      "cardId": "A3-085",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-086": {
+      "cardId": "A3-086",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-088": {
+      "cardId": "A3-088",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-089": {
+      "cardId": "A3-089",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-091": {
+      "cardId": "A3-091",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-093": {
+      "cardId": "A3-093",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-094": {
+      "cardId": "A3-094",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-095": {
+      "cardId": "A3-095",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-096": {
+      "cardId": "A3-096",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-097": {
+      "cardId": "A3-097",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-098": {
+      "cardId": "A3-098",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-101": {
+      "cardId": "A3-101",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-103": {
+      "cardId": "A3-103",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-104": {
+      "cardId": "A3-104",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-105": {
+      "cardId": "A3-105",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-106": {
+      "cardId": "A3-106",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-108": {
+      "cardId": "A3-108",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-110": {
+      "cardId": "A3-110",
+      "cardCount": 4,
+      "fullCardInfo": null
+    },
+    "A3-112": {
+      "cardId": "A3-112",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-113": {
+      "cardId": "A3-113",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-114": {
+      "cardId": "A3-114",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-115": {
+      "cardId": "A3-115",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-116": {
+      "cardId": "A3-116",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-117": {
+      "cardId": "A3-117",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-118": {
+      "cardId": "A3-118",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-120": {
+      "cardId": "A3-120",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-121": {
+      "cardId": "A3-121",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-122": {
+      "cardId": "A3-122",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-124": {
+      "cardId": "A3-124",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-126": {
+      "cardId": "A3-126",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-128": {
+      "cardId": "A3-128",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-129": {
+      "cardId": "A3-129",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-130": {
+      "cardId": "A3-130",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-133": {
+      "cardId": "A3-133",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-134": {
+      "cardId": "A3-134",
+      "cardCount": 3,
+      "fullCardInfo": null
+    },
+    "A3-136": {
+      "cardId": "A3-136",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-137": {
+      "cardId": "A3-137",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-138": {
+      "cardId": "A3-138",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-141": {
+      "cardId": "A3-141",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-142": {
+      "cardId": "A3-142",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-144": {
+      "cardId": "A3-144",
+      "cardCount": 5,
+      "fullCardInfo": null
+    },
+    "A3-147": {
+      "cardId": "A3-147",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-148": {
+      "cardId": "A3-148",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-150": {
+      "cardId": "A3-150",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-151": {
+      "cardId": "A3-151",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-154": {
+      "cardId": "A3-154",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-155": {
+      "cardId": "A3-155",
+      "cardCount": 2,
+      "fullCardInfo": null
+    },
+    "A3-160": {
+      "cardId": "A3-160",
+      "cardCount": 1,
+      "fullCardInfo": null
+    },
+    "A3-236": {
+      "cardId": "A3-236",
+      "cardCount": 1,
+      "fullCardInfo": null
+    }
+  }
+}

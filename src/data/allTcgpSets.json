@@ -1,0 +1,96 @@
+{
+  "name": "Pokémon TCG Pocket",
+  "id": "tcgp",
+  "sets": [
+    {
+      "id": "P-A",
+      "cardCount": {
+        "total": 100
+      }
+    },
+    {
+      "id": "A1",
+      "cardCount": {
+        "total": 286
+      }
+    },
+    {
+      "id": "A1a",
+      "cardCount": {
+        "total": 86
+      }
+    },
+    {
+      "id": "A2",
+      "cardCount": {
+        "total": 207
+      }
+    },
+    {
+      "id": "A2a",
+      "cardCount": {
+        "total": 96
+      }
+    },
+    {
+      "id": "A2b",
+      "cardCount": {
+        "total": 111
+      }
+    },
+    {
+      "id": "A3",
+      "cardCount": {
+        "total": 239
+      }
+    },
+    {
+      "id": "A3a",
+      "cardCount": {
+        "total": 103
+      }
+    },
+    {
+      "id": "A3b",
+      "cardCount": {
+        "total": 107
+      }
+    },
+    {
+      "id": "A4",
+      "cardCount": {
+        "total": 241
+      }
+    },
+    {
+      "id": "A4a",
+      "cardCount": {
+        "total": 105
+      }
+    },
+    {
+      "id": "B1",
+      "cardCount": {
+        "total": 331
+      }
+    },
+    {
+      "id": "B1a",
+      "cardCount": {
+        "total": 103
+      }
+    },
+    {
+      "id": "B2",
+      "cardCount": {
+        "total": 234
+      }
+    },
+    {
+      "id": "B2a",
+      "cardCount": {
+        "total": 131
+      }
+    }
+  ]
+}
